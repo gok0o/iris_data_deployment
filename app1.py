@@ -4,7 +4,7 @@ import pickle
 import numpy as np
 
 # Load trained model (file is in project root)
-with open("../iris_model.pkl", "rb") as f:
+with open("iris_model.pkl", "rb") as f:
     model = pickle.load(f)
 
 st.title("🌸 Iris Flower Classifier")
@@ -22,3 +22,4 @@ if st.button("Predict"):
     prediction = model.predict(features)[0]
     species = ["Setosa", "Versicolor", "Virginica"]
     st.success(f"Predicted Species: {species[prediction]}")
+
